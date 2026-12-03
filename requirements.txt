@@ -1,0 +1,6 @@
+python-telegram-bot[job-queue]>=21.6
+notion-client>=2.2.1
+google-genai>=1.0.0
+python-dotenv>=1.0.1
+requests>=2.32.0
+tzdata>=2024.1
